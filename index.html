@@ -31,6 +31,18 @@ h1 em{background:linear-gradient(100deg,#FFD66B,#F2A900 55%,#c97f00);-webkit-bac
 .hero>div:first-child{animation:rise .9s both}
 @keyframes rise{from{transform:translateY(18px);opacity:.01}to{transform:none;opacity:1}}
 </style>
+<style>
+.mark{width:min(460px,92vw)!important;justify-self:end}
+.mark canvas{position:absolute;inset:0;width:100%;height:100%;display:none;border-radius:24px;cursor:grab}
+.mark.live canvas{display:block}.mark.live svg{display:none}
+.mark.live::after{content:"3D · ಎಳೆದು ತಿರುಗಿಸಿ";position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:.7rem;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
+@media(max-width:700px){.mark{width:min(340px,92vw)!important;justify-self:center}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.rail{perspective:1000px}.poster{transform-style:preserve-3d;will-change:transform}
+.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);transform:translateX(var(--sh,-120%));transition:transform .6s;pointer-events:none}
+.poster:hover::after{--sh:120%}
+.step,.kind{transition:transform .3s,box-shadow .3s}.step:hover,.kind:hover{transform:translateY(-4px)}
+</style>
 </head>
 <body>
 <style>
@@ -65,10 +77,10 @@ h1 em{font-style:normal;color:var(--gold);font-family:var(--body);font-weight:70
 <div>
 <p class="eyebrow">Kannada Facts &amp; Tips</p>
 <h1>ದಿನಕ್ಕೊಂದು <em>Spark</em></h1>
-<p class="lead">ಕರ್ನಾಟಕದ ಊರು, ದೇವಸ್ಥಾನ, ಕೋಟೆ ಮತ್ತು ಮರೆತುಹೋದ ಕಥೆಗಳು. <strong>3D animation, Kannada voice, 60 seconds.</strong> ಪ್ರತಿ fact ಕನಿಷ್ಠ ಎರಡು sources ನಲ್ಲಿ check ಮಾಡಿ ಹೇಳ್ತೀವಿ.</p>
-<div class="btns"><a class="btn solid" href="https://www.instagram.com/smartspark.in/">Follow on Instagram</a><a class="btn ghost" href="#suggest">ನಿಮ್ಮ ಊರು Suggest ಮಾಡಿ</a></div>
+<p class="lead">ಕರ್ನಾಟಕದ ಊರು, ದೇವಸ್ಥಾನ, ಕೋಟೆ ಮತ್ತು ಮರೆತುಹೋದ ಕಥೆಗಳು. <strong>3D animation, Kannada voice, 60 seconds.</strong> ಪ್ರತಿ fact ಅನ್ನ ಹಲವು sources ನಲ್ಲಿ check ಮಾಡಿ ಹೇಳ್ತೀವಿ.</p>
+<div class="btns"><a class="btn solid" href="https://www.instagram.com/smartspark.in/">Follow on Instagram</a><a class="btn ghost" href="#order">ನಿಮಗೂ Reel ಬೇಕಾ?</a></div>
 </div>
-<div class="mark" aria-hidden="true"><svg viewBox="0 0 200 200"><g class="ring"><circle cx="100" cy="100" r="92" fill="none" stroke="#F2A900" stroke-width="1.5" stroke-dasharray="3 9"/></g><circle cx="100" cy="100" r="74" fill="#0D2048" stroke="#25396a" stroke-width="2"/><path class="bolt" d="M112 40 70 108h32l-10 52 46-74h-32z" fill="#F2A900"/></svg></div>
+<div class="mark" aria-hidden="true"><canvas id="scene3d" width="600" height="600"></canvas><svg viewBox="0 0 200 200"><g class="ring"><circle cx="100" cy="100" r="92" fill="none" stroke="#F2A900" stroke-width="1.5" stroke-dasharray="3 9"/></g><circle cx="100" cy="100" r="74" fill="#0D2048" stroke="#25396a" stroke-width="2"/><path class="bolt" d="M112 40 70 108h32l-10 52 46-74h-32z" fill="#F2A900"/></svg></div>
 </header>
 </div>
 <div class="ticker" aria-hidden="true"><div>
@@ -89,7 +101,7 @@ h2{font-family:var(--display);font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2
 <section><div class="wrap">
 <div class="sec"><h2>ಒಂದು Spark ಹೇಗೆ ತಯಾರಾಗುತ್ತೆ</h2><small>Process</small></div>
 <div class="steps">
-<div class="step"><b>01</b><h3>Research</h3><p>ಪ್ರತಿ number ಮತ್ತು ವರ್ಷಕ್ಕೆ ಎರಡು sources. ಖಚಿತವಿಲ್ಲದ್ದನ್ನ "ಅಂತ ಹೇಳ್ತಾರೆ" ಅಂತ ಹೇಳ್ತೀವಿ.</p></div>
+<div class="step"><b>01</b><h3>Research</h3><p>ಪ್ರತಿ number ಮತ್ತು ವರ್ಷವನ್ನ ಹಲವು sources ನಲ್ಲಿ check ಮಾಡ್ತೀವಿ. ಖಚಿತವಿಲ್ಲದ್ದನ್ನ "ಅಂತ ಹೇಳ್ತಾರೆ" ಅಂತ ಹೇಳ್ತೀವಿ.</p></div>
 <div class="step"><b>02</b><h3>Kannada Script</h3><p>ಸರಳ ಕನ್ನಡ, ಒಂದು ನಿಮಿಷದ ಕಥೆ. ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ.</p></div>
 <div class="step"><b>03</b><h3>3D Reel</h3><p>Low-poly animation, word-by-word captions. ದೃಶ್ಯಗಳು illustration ಅಂತ ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸ್ತೀವಿ.</p></div>
 </div>
@@ -109,8 +121,42 @@ h2{font-family:var(--display);font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2
 </style>
 <section><div class="wrap">
 <div class="sec"><h2>ಇದುವರೆಗಿನ Reels</h2><small>Cover gallery</small></div>
-<div class="rail" tabindex="0" aria-label="Reel covers, scroll sideways"><article class="poster"><img src="covers/01.jpg" alt="Cover of reel 01: Village story · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">01</span><b>ಪಟ್ಟನಾಯಕನಹಳ್ಳಿ</b><span>Village story · Sira taluk</span><i>ಶಿರಾ ತಾಲೂಕು</i></div></article><article class="poster"><img src="covers/02.jpg" alt="Cover of reel 02: Temple · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">02</span><b>ಸೀಬಿ ನರಸಿಂಹ ದೇವಸ್ಥಾನ</b><span>Temple · Sira taluk</span><i>Seebi</i></div></article><article class="poster"><img src="covers/03.jpg" alt="Cover of reel 03: Transport · Bengaluru" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">03</span><b>BMTC ಬಸ್‌ಗಳು</b><span>Transport · Bengaluru</span><i>ಬೆಂಗಳೂರು</i></div></article><article class="poster"><img src="covers/04.jpg" alt="Cover of reel 04: Temple · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">04</span><b>ಕ್ಯಾದಿಗುಂಟೆ ರಂಗನಾಥ ಸ್ವಾಮಿ</b><span>Temple · Sira taluk</span><i>Kyadigunte</i></div></article><article class="poster"><img src="covers/05.jpg" alt="Cover of reel 05: Fort · Tumakuru district" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">05</span><b>ಮಧುಗಿರಿ ಕೋಟೆ</b><span>Fort · Tumakuru district</span><i>43 km · 3,930 ft</i></div></article><article class="poster"><img src="covers/06.jpg" alt="Cover of reel 06: History · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">06</span><b>ಶಿರಾ ಇತಿಹಾಸ + ರಂಗನಾಥಪುರ</b><span>History · Sira taluk</span><i>Sira Subah 1687</i></div></article></div>
+<div class="rail" tabindex="0" aria-label="Reel covers, scroll sideways"><article class="poster"><img src="covers/01.jpg" alt="Cover of reel 01: Village story · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">01</span><b>ಪಟ್ಟನಾಯಕನಹಳ್ಳಿ</b><span>Village story · Sira taluk</span><i>ಶಿರಾ ತಾಲೂಕು</i></div></article><article class="poster"><img src="covers/02.jpg" alt="Cover of reel 02: Temple · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">02</span><b>ಸೀಬಿ ನರಸಿಂಹ ದೇವಸ್ಥಾನ</b><span>Temple · Sira taluk</span><i>ಸೀಬಿ</i></div></article><article class="poster"><img src="covers/03.jpg" alt="Cover of reel 03: Transport · Bengaluru" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">03</span><b>BMTC ಬಸ್‌ಗಳು</b><span>Transport · Bengaluru</span><i>ಬೆಂಗಳೂರು</i></div></article><article class="poster"><img src="covers/04.jpg" alt="Cover of reel 04: Temple · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">04</span><b>ಕ್ಯಾದಿಗುಂಟೆ ರಂಗನಾಥ ಸ್ವಾಮಿ</b><span>Temple · Sira taluk</span><i>ಕ್ಯಾದಿಗುಂಟೆ</i></div></article><article class="poster"><img src="covers/05.jpg" alt="Cover of reel 05: Fort · Tumakuru district" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">05</span><b>ಮಧುಗಿರಿ ಕೋಟೆ</b><span>Fort · Tumakuru district</span><i>43 km · 3,930 ft</i></div></article><article class="poster"><img src="covers/06.jpg" alt="Cover of reel 06: History · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">06</span><b>ಶಿರಾ ಇತಿಹಾಸ + ರಂಗನಾಥಪುರ</b><span>History · Sira taluk</span><i>Sira Subah 1687</i></div></article><article class="poster"><img src="covers/07.jpg" alt="Cover of reel: Ayyappa" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">07</span><b>ಅಯ್ಯಪ್ಪ · ಶಬರಿಮಲೆ</b><span>Temple story</span><i>Sabarimala</i></div></article><article class="poster"><img src="covers/08.jpg" alt="Cover of reel: Baragur" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">08</span><b>ಬರಗೂರು</b><span>Village story · Sira taluk</span><i>ಶಿರಾ ತಾಲೂಕು</i></div></article><article class="poster"><img src="covers/09.jpg" alt="Cover of reel: Devarayanadurga" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">09</span><b>ದೇವರಾಯನದುರ್ಗ</b><span>Twin Narasimha temples</span><i>ತುಮಕೂರು</i></div></article></div>
 <p class="hint">ಪಕ್ಕಕ್ಕೆ swipe ಮಾಡಿ → ಎಲ್ಲಾ reels Instagram @smartspark.in ನಲ್ಲಿ</p>
+</div></section>
+
+<style>
+#order .opts{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+select{width:100%;padding:13px;border-radius:4px;border:1px solid var(--line);background:var(--ink);color:var(--text);font:inherit}
+.kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:8px 0 30px}
+.kind{border:1px solid var(--line);border-left:3px solid var(--gold);padding:16px;border-radius:4px;background:var(--panel)}
+.kind b{display:block;font-family:var(--display)}
+.kind span{color:var(--mute);font-size:.85rem}
+</style>
+<section id="order"><div class="wrap">
+<div class="sec"><h2>ನಿಮಗೂ ಒಂದು Reel ಬೇಕಾ?</h2><small>Get a Reel</small></div>
+<p class="lead2">ನಿಮ್ಮ ದೇವಸ್ಥಾನ, ಊರು, ಅಂಗಡಿ ಅಥವಾ ಕಾರ್ಯಕ್ರಮದ ಬಗ್ಗೆ ಇದೇ ಸ್ಟೈಲ್‌ನಲ್ಲಿ 3D Kannada reel ಮಾಡಿಕೊಡ್ತೀವಿ. ಯಾರಿಗೆ ಯಾವ ತರದ video ಬೇಕು ಅಂತ ಕೆಳಗೆ ಬರೆದು DM ಮಾಡಿ.</p>
+<div class="kinds">
+<div class="kind"><b>ದೇವಸ್ಥಾನ</b><span>Temple story reel</span></div>
+<div class="kind"><b>ಊರು / ಹಳ್ಳಿ</b><span>Village &amp; taluk story</span></div>
+<div class="kind"><b>Business / ಅಂಗಡಿ</b><span>Local business intro</span></div>
+<div class="kind"><b>Event / ಜಾತ್ರೆ</b><span>Festival &amp; event reel</span></div>
+</div>
+<div class="grid2">
+<form onsubmit="return false">
+<label for="kind">ಯಾವ ತರದ video · Type</label>
+<select id="kind"><option>ದೇವಸ್ಥಾನ</option><option>ಊರು / ಹಳ್ಳಿ</option><option>Business / ಅಂಗಡಿ</option><option>Event / ಜಾತ್ರೆ</option><option>ಬೇರೆ</option></select>
+<label for="who">ನಿಮ್ಮ ಹೆಸರು · Name</label><input id="who" autocomplete="off" placeholder="ನಿಮ್ಮ ಹೆಸರು">
+<label for="where2">ಊರು · Place</label><input id="where2" autocomplete="off" placeholder="ಉದಾ: ಶಿರಾ, ತುಮಕೂರು">
+<label for="need">ಏನು ಬೇಕು · Details</label><textarea id="need" placeholder="ಯಾವುದರ ಬಗ್ಗೆ, ಯಾವಾಗ ಬೇಕು, ನಿಮ್ಮ ಬಳಿ ಇರೋ ಫೋಟೋ…"></textarea>
+</form>
+<div>
+<label style="margin-top:14px">Your message</label>
+<div class="msg" id="out2">ವಿವರ ಬರೆದ್ರೆ ಇಲ್ಲಿ message ಕಾಣಿಸುತ್ತೆ.</div>
+<div class="btns" style="margin-top:14px"><button class="btn solid" id="copy2" type="button">Copy ಮಾಡಿ</button><a class="btn ghost" href="https://ig.me/m/smartspark.in">Instagram DM ನಲ್ಲಿ ಕಳಿಸಿ</a></div>
+<p class="note" id="st2" role="status"></p>
+</div>
+</div>
 </div></section>
 
 <style>
@@ -166,7 +212,73 @@ $('copy').addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(m);$('st').textContent='Copy ಆಯ್ತು. ಈಗ Instagram DM ನಲ್ಲಿ paste ಮಾಡಿ.'}
   catch(e){$('st').textContent='Copy ಆಗಲಿಲ್ಲ. ಮೇಲಿನ message ಒತ್ತಿ ಹಿಡಿದು copy ಮಾಡಿ.'}
 });
+
+const E2='ವಿವರ ಬರೆದ್ರೆ ಇಲ್ಲಿ message ಕಾಣಿಸುತ್ತೆ.';
+function build2(){
+  const k=$('kind').value,w=$('who').value.trim(),p=$('where2').value.trim(),n=$('need').value.trim();
+  if(!w&&!p&&!n){$('out2').textContent=E2;return''}
+  let m='ನಮಸ್ಕಾರ SMART SPARK! ನಮಗೆ '+k+' ಬಗ್ಗೆ reel ಬೇಕು.';
+  if(w)m+='\nಹೆಸರು: '+w;
+  if(p)m+='\nಊರು: '+p;
+  if(n)m+='\nವಿವರ: '+n;
+  $('out2').textContent=m;return m;
+}
+['kind','who','where2','need'].forEach(x=>$(x).addEventListener('input',build2));
+$('copy2').addEventListener('click',async()=>{
+  const m=build2();
+  if(!m){$('st2').textContent='ಮೊದಲು ಸ್ವಲ್ಪ ವಿವರ ಬರೆಯಿರಿ.';return}
+  try{await navigator.clipboard.writeText(m);$('st2').textContent='Copy ಆಯ್ತು. ಈಗ Instagram DM ನಲ್ಲಿ paste ಮಾಡಿ.'}
+  catch(e){$('st2').textContent='Copy ಆಗಲಿಲ್ಲ. ಮೇಲಿನ message ಒತ್ತಿ ಹಿಡಿದು copy ಮಾಡಿ.'}
+});
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+const mark=document.querySelector('.mark'),cv=document.getElementById('scene3d');
+try{
+const THREE=await import('three');
+const r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+const sc=new THREE.Scene();sc.fog=new THREE.Fog(0x07122A,14,34);
+const cam=new THREE.PerspectiveCamera(38,1,.1,100);
+const M=(c,e=0)=>new THREE.MeshStandardMaterial({color:c,flatShading:true,roughness:.9,emissive:c,emissiveIntensity:e});
+sc.add(new THREE.AmbientLight(0x8fa6d8,.9));const dl=new THREE.DirectionalLight(0xffe2a0,2.2);dl.position.set(6,9,5);sc.add(dl);
+const g=new THREE.Group();sc.add(g);
+const base=new THREE.Mesh(new THREE.CylinderGeometry(6.2,6.6,.5,9),M(0x1b3a78));base.position.y=-.25;g.add(base);
+const hill=new THREE.Mesh(new THREE.ConeGeometry(4.2,4.6,8),M(0x9a8f7a));hill.position.y=2.3;g.add(hill);
+const hill2=new THREE.Mesh(new THREE.ConeGeometry(2.4,2.6,7),M(0x857b68));hill2.position.set(-3.6,1.3,1.2);g.add(hill2);
+[[1.3,.5,0xe9e2cf],[1,.5,0xb5442e],[.7,.5,0xe9e2cf],[.45,.45,0xb5442e]].reduce((y,[w,h,c])=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,w),M(c));m.position.y=y+h/2;g.add(m);return y+h},4.6);
+const tip=new THREE.Mesh(new THREE.SphereGeometry(.14,8,6),M(0xF2A900,.8));tip.position.y=6.45;g.add(tip);
+const tree=(x,z,s)=>{const t=new THREE.Mesh(new THREE.ConeGeometry(.5*s,1.4*s,6),M(0x3f7d44));t.position.set(x,.7*s,z);g.add(t)};
+[[3.6,2.2,1.2],[4.4,-.6,1],[-2.2,3.6,1.1],[2.2,4,.9],[-4.8,-1.5,1],[0,-4.6,1.2],[3,-3.6,1]].forEach(a=>tree(...a));
+const pond=new THREE.Mesh(new THREE.CylinderGeometry(1.1,1.1,.08,14),new THREE.MeshStandardMaterial({color:0x4aa3d8,emissive:0x2a7ab0,emissiveIntensity:.5}));pond.position.set(-1.6,.04,3.4);g.add(pond);
+// bolt
+const sh=new THREE.Shape();[[112,40],[70,108],[102,108],[92,160],[138,86],[106,86]].forEach(([x,y],i)=>{const p=[(x-100)/22,-(y-100)/22];i?sh.lineTo(...p):sh.moveTo(...p)});
+const bolt=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:.35,bevelEnabled:true,bevelSize:.06,bevelThickness:.06,bevelSegments:1}),M(0xF2A900,.55));bolt.position.set(0,8.2,0);bolt.scale.setScalar(.9);sc.add(bolt);
+const bl=new THREE.PointLight(0xF2A900,60,16);bl.position.set(0,8,1);sc.add(bl);
+// stars
+const pts=new Float32Array(240*3);for(let i=0;i<240;i++){const a=Math.random()*6.28,d=4+Math.random()*8;pts[i*3]=Math.cos(a)*d;pts[i*3+1]=Math.random()*11;pts[i*3+2]=Math.sin(a)*d}
+const stars=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',new THREE.BufferAttribute(pts,3)),new THREE.PointsMaterial({color:0xffd66b,size:.09}));sc.add(stars);
+let ang=.6,tx=0,ty=0,drag=false,lx=0,vis=true;
+const size=()=>{const w=cv.clientWidth||400,h=cv.clientHeight||400;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};size();addEventListener('resize',size);
+cv.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+cv.addEventListener('pointerup',()=>{drag=false;cv.style.cursor='grab'});
+cv.addEventListener('pointermove',e=>{if(drag){ang-=(e.clientX-lx)*.01;lx=e.clientX}else{const b=cv.getBoundingClientRect();tx=(e.clientX-b.left)/b.width-.5;ty=(e.clientY-b.top)/b.height-.5}});
+new IntersectionObserver(([e])=>vis=e.isIntersecting).observe(cv);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const t0=performance.now();
+function frame(){requestAnimationFrame(frame);if(!vis&&!calm)return;const t=(performance.now()-t0)/1000;
+ if(!drag&&!calm)ang+=.0032;
+ const R=21,hgt=9+ty*-3;cam.position.set(Math.sin(ang+tx*.6)*R,hgt,Math.cos(ang+tx*.6)*R);cam.lookAt(0,4.2,0);
+ bolt.rotation.y=t*1.2;bolt.position.y=8.2+Math.sin(t*1.6)*.35;bl.intensity=55+Math.sin(t*3)*15;stars.rotation.y=t*.03;tip.scale.setScalar(1+Math.sin(t*4)*.25);
+ r.render(sc,cam)}
+frame();mark.classList.add('live');
+}catch(e){console.warn('3D hero off',e)}
+// reveal on scroll + 3D tilt on posters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.step,.kind,.sec,.lead').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.poster').forEach(p=>{
+ p.addEventListener('pointermove',e=>{const b=p.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;p.style.transform=`translateY(-6px) rotateY(${x*14}deg) rotateX(${-y*14}deg)`});
+ p.addEventListener('pointerleave',()=>p.style.transform='')});
+</script>
 </body>
 </html>
