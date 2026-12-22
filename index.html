@@ -3,136 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SMART SPARK</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2307122A'/%3E%3Cpath d='M58 10 28 56h20l-6 34 32-48H54z' fill='%23F2A900'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#07122A">
+<title>SMART SPARK | Kannada Facts &amp; Tips</title>
+<link rel="icon" type="image/svg+xml" href="logo/logo-icon.svg">
+<link rel="apple-touch-icon" href="logo/logo-profile.png">
+<meta name="theme-color" content="#F6F1E7">
 <meta property="og:title" content="SMART SPARK | Kannada Facts &amp; Tips">
 <meta property="og:description" content="ದಿನಕ್ಕೊಂದು Spark: Karnataka towns, temples and stories in 60-second 3D Kannada reels.">
-<meta name="claude:search" content="A premium dark navy and gold home page for a Kannada and English Instagram channel of 60-second 3D explainer reels about Karnataka towns, temples and hidden stories. It has a bold bilingual hero, a ledger of reels made so far with one key fact each, and a form that writes a message suggesting a place for the next reel. Works as a link-in-bio page.">
+<meta property="og:image" content="covers/09.jpg">
+<meta name="claude:search" content="Premium cream and navy home page for a Kannada Instagram channel of 60-second 3D reels about Karnataka towns and temples, with an interactive 3D hero, a reel gallery, and forms to request a reel by DM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@600;800&family=Noto+Sans+Kannada:wght@400;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* layout idea: left-aligned editorial hero, a numbered ledger of reels, one gold accent on deep navy */
-:root{--ink:#07122A;--panel:#0D2048;--line:#25396a;--text:#EEF1F8;--mute:#93A3C4;--gold:#F2A900;
---display:"Noto Serif Kannada","Sora",Georgia,serif;--body:"Sora","Noto Sans Kannada",system-ui,sans-serif;color-scheme:dark}
+:root{--paper:#F6F1E7;--card:#FFFFFF;--ink:#07122A;--navy:#0B1B3F;--navy2:#12306B;--gold:#F2A900;--gold2:#C97F00;--mute:#5B6785;--line:#E4DCCB;
+--display:"Noto Serif Kannada","Sora",Georgia,serif;--body:"Sora","Noto Sans Kannada",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--text);font-family:var(--body);line-height:1.65}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-h1,h2{text-wrap:balance}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-body{background:radial-gradient(900px 500px at 85% -5%,#1b3a78 0,transparent 60%),var(--ink)}
-.wrap,.ticker,footer{position:relative;z-index:1}
-h1 em{background:linear-gradient(100deg,#FFD66B,#F2A900 55%,#c97f00);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero>div:first-child{animation:rise .9s both}
-@keyframes rise{from{transform:translateY(18px);opacity:.01}to{transform:none;opacity:1}}
-</style>
-<style>
-.mark{width:min(460px,92vw)!important;justify-self:end}
-.mark canvas{position:absolute;inset:0;width:100%;height:100%;display:none;border-radius:24px;cursor:grab}
-.mark.live canvas{display:block}.mark.live svg{display:none}
-.mark.live::after{content:"3D · ಎಳೆದು ತಿರುಗಿಸಿ";position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:.7rem;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
-@media(max-width:700px){.mark{width:min(340px,92vw)!important;justify-self:center}}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
-.rail{perspective:1000px}.poster{transform-style:preserve-3d;will-change:transform}
+/* nav */
+.nav{position:sticky;top:12px;z-index:20;margin:12px auto 0;max-width:1076px;width:calc(100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 14px;border-radius:999px;background:rgba(246,241,231,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 10px 30px -18px rgba(7,18,42,.35)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:.82rem}
+.brand img{width:34px;height:34px;border-radius:10px}
+.brand em{font-style:normal;color:var(--gold2)}
+.links{display:flex;gap:22px;font-size:.85rem;color:var(--mute)}
+.links a{text-decoration:none}.links a:hover{color:var(--ink)}
+.pill{background:var(--ink);color:#fff;text-decoration:none;font-size:.82rem;font-weight:600;padding:10px 18px;border-radius:999px;transition:transform .2s,background .2s}
+.pill:hover{background:var(--navy2);transform:translateY(-1px)}
+@media(max-width:760px){.links{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:56px 0 70px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.7rem,7.4vw,5.6rem);line-height:1.1;letter-spacing:-.01em}
+h1 em{font-style:normal;font-family:var(--body);letter-spacing:-.04em;background:linear-gradient(100deg,#E59B00,#F2A900 40%,#C97F00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:46ch;color:var(--mute);margin:22px 0 30px;font-size:1.05rem}
+.lead strong{color:var(--ink);font-weight:600}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;font-family:var(--body);font-size:.92rem;border:1.5px solid var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.solid{background:var(--ink);color:#fff;box-shadow:0 12px 26px -12px rgba(7,18,42,.7)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.stats{display:flex;gap:32px;margin-top:36px;flex-wrap:wrap}
+.stat b{display:block;font-family:var(--display);font-size:1.9rem;line-height:1.1}
+.stat span{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.stage{position:relative;aspect-ratio:1/1.08;border-radius:32px;overflow:hidden;background:radial-gradient(120% 90% at 70% 0,#1d4290 0,#0B1B3F 55%,#060f26 100%);box-shadow:0 40px 80px -30px rgba(7,18,42,.65),inset 0 0 0 1px rgba(255,255,255,.07)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:none;cursor:grab}
+.stage.live canvas{display:block}
+.stage svg.fb{position:absolute;inset:0;margin:auto;width:46%;height:46%}
+.stage.live svg.fb{display:none}
+.chip{position:absolute;z-index:2;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);padding:7px 13px;border-radius:999px}
+.chip.a{left:16px;top:16px}.chip.b{right:16px;bottom:16px;color:var(--gold)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:36px}.stage{order:-1;aspect-ratio:1/.9}}
+/* ticker */
+.ticker{background:var(--ink);color:#c9d3ec;overflow:hidden;white-space:nowrap;padding:14px 0;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.ticker div{display:inline-block;animation:slide 34s linear infinite}
+.ticker span{margin:0 20px;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:84px 0}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4.4vw,2.8rem);line-height:1.2;text-wrap:balance}
+.sec small{color:var(--gold2);letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;font-weight:600}
+/* reels (dark band) */
+#reels{background:var(--ink);color:#EEF1F8;border-radius:40px 40px 0 0;margin-top:0}
+#reels h2{color:#fff}#reels small{color:var(--gold)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 22px 26px;margin:0 -22px;scrollbar-color:var(--gold) #12306B;perspective:1000px}
+.poster{position:relative;flex:0 0 min(264px,70vw);aspect-ratio:9/16;border-radius:20px;overflow:hidden;scroll-snap-align:start;border:1px solid rgba(255,255,255,.1);background:#0D2048;transition:transform .35s,border-color .35s,box-shadow .35s;transform-style:preserve-3d;will-change:transform}
+.poster:hover{border-color:var(--gold);box-shadow:0 26px 50px -16px rgba(242,169,0,.4)}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
 .poster::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);transform:translateX(var(--sh,-120%));transition:transform .6s;pointer-events:none}
 .poster:hover::after{--sh:120%}
-.step,.kind{transition:transform .3s,box-shadow .3s}.step:hover,.kind:hover{transform:translateY(-4px)}
+.cap{position:absolute;inset:auto 0 0 0;padding:50px 16px 16px;background:linear-gradient(transparent,rgba(5,12,30,.95) 55%);display:flex;flex-direction:column;gap:2px}
+.cap b{font-family:var(--display);font-size:1rem;line-height:1.3}
+.cap span{font-size:.72rem;color:#93A3C4}
+.cap i{font-style:normal;align-self:flex-start;margin-top:7px;font-size:.7rem;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 11px}
+.pn{position:absolute;top:-34px;left:16px;font-family:var(--display);font-size:1.5rem;color:var(--gold)!important;text-shadow:0 2px 10px #000}
+.hint{color:#93A3C4;font-size:.8rem;margin-top:6px}
+/* process bento */
+.bento{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.bento>div{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.bento>div:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(7,18,42,.45)}
+.bento b{font-family:var(--display);font-size:3.4rem;line-height:1;color:var(--gold);opacity:.9}
+.bento h3{font-size:1.15rem;margin:14px 0 6px}
+.bento p{color:var(--mute);font-size:.93rem}
+.bento>div:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bento>div:first-child p{color:#b6c2e0}
+@media(max-width:820px){.bento{grid-template-columns:1fr}}
+/* order + suggest */
+.kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:6px 0 34px}
+.kind{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;transition:transform .3s}
+.kind:hover{transform:translateY(-4px)}
+.kind b{display:block;font-family:var(--display);font-size:1.05rem}
+.kind span{color:var(--mute);font-size:.85rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:34px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:34px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr;padding:22px}}
+label{display:block;margin:14px 0 6px;font-size:.8rem;color:var(--mute);letter-spacing:.06em}
+input,textarea,select{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:#FBF8F1;color:var(--ink);font:inherit}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);border-color:transparent}
+textarea{min-height:96px;resize:vertical}
+.msg{padding:18px;border:1.5px dashed var(--gold2);border-radius:18px;white-space:pre-wrap;min-height:130px;background:#FFF9EA}
+.note{font-size:.85rem;color:var(--mute);margin-top:10px;min-height:1.4em}
+.lead2{color:var(--mute);max-width:56ch;margin:-10px 0 24px}
+#suggest{padding-top:20px}
+/* footer */
+footer{background:var(--ink);color:#93A3C4;padding:46px 0;font-size:.85rem;border-radius:40px 40px 0 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+footer img{height:46px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
 </style>
 </head>
 <body>
-<style>
-.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.top b{color:var(--gold)}
-.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;padding:36px 0 56px}
-.eyebrow{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1.12}
-h1 em{font-style:normal;color:var(--gold);font-family:var(--body);font-weight:700;letter-spacing:-.03em}
-.lead{max-width:46ch;color:var(--mute);margin:20px 0 28px;font-size:1.05rem}
-.lead strong{color:var(--text);font-weight:600}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:14px 26px;border-radius:4px;font-weight:600;text-decoration:none;font-family:var(--body);font-size:.95rem;border:1.5px solid var(--gold);cursor:pointer;transition:transform .2s,background .2s}
-.btn.solid{background:var(--gold);color:#101010}
-.btn.ghost{background:transparent;color:var(--text)}
-.btn:hover{transform:translateY(-2px)}
-.mark{justify-self:center;width:min(300px,70vw);aspect-ratio:1;position:relative}
-.mark svg{width:100%;height:100%;overflow:visible}
-.ring{transform-origin:center;animation:spin 40s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.bolt{animation:glow 3s ease-in-out infinite}
-@keyframes glow{50%{filter:drop-shadow(0 0 16px rgba(242,169,0,.7))}}
-@media(max-width:700px){.hero{grid-template-columns:1fr}.mark{order:-1;width:150px;justify-self:start}}
-.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:12px 0;color:var(--mute);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
-.ticker div{display:inline-block;animation:slide 30s linear infinite}
-.ticker span{margin:0 18px;color:var(--gold)}
-@keyframes slide{to{transform:translateX(-50%)}}
-</style>
-<div class="wrap">
-<nav class="top"><span><b>⚡</b> SMART SPARK</span><span>@smartspark.in</span></nav>
+<nav class="nav"><a class="brand" href="#top"><img src="logo/logo-icon.svg" alt="SMART SPARK logo"><span>SMART <em>SPARK</em></span></a><div class="links"><a href="#reels">Reels</a><a href="#process">Process</a><a href="#order">Get a Reel</a><a href="#suggest">Suggest</a></div><a class="pill" href="https://www.instagram.com/smartspark.in/">Follow</a></nav>
+<div class="wrap" id="top">
 <header class="hero">
 <div>
 <p class="eyebrow">Kannada Facts &amp; Tips</p>
 <h1>ದಿನಕ್ಕೊಂದು <em>Spark</em></h1>
-<p class="lead">ಕರ್ನಾಟಕದ ಊರು, ದೇವಸ್ಥಾನ, ಕೋಟೆ ಮತ್ತು ಮರೆತುಹೋದ ಕಥೆಗಳು. <strong>3D animation, Kannada voice, 60 seconds.</strong> ಪ್ರತಿ fact ಅನ್ನ ಹಲವು sources ನಲ್ಲಿ check ಮಾಡಿ ಹೇಳ್ತೀವಿ.</p>
-<div class="btns"><a class="btn solid" href="https://www.instagram.com/smartspark.in/">Follow on Instagram</a><a class="btn ghost" href="#order">ನಿಮಗೂ Reel ಬೇಕಾ?</a></div>
+<p class="lead">ಕರ್ನಾಟಕದ ಊರು, ದೇವಸ್ಥಾನ, ಕೋಟೆ ಮತ್ತು ಮರೆತುಹೋದ ಕಥೆಗಳು. <strong>3D animation, Kannada voice, ಒಂದೇ ನಿಮಿಷದಲ್ಲಿ.</strong> ಪ್ರತಿ fact ಅನ್ನ ಹಲವು sources ನಲ್ಲಿ check ಮಾಡಿ ಹೇಳ್ತೀವಿ.</p>
+<div class="btns"><a class="btn solid" href="https://www.instagram.com/smartspark.in/">Follow on Instagram →</a><a class="btn ghost" href="#order">ನಿಮಗೂ Reel ಬೇಕಾ?</a></div>
+<div class="stats"><div class="stat"><b>9</b><span>Reels ready</span></div><div class="stat"><b>~60s</b><span>Per story</span></div><div class="stat"><b>ಕನ್ನಡ</b><span>Voice &amp; captions</span></div></div>
 </div>
-<div class="mark" aria-hidden="true"><canvas id="scene3d" width="600" height="600"></canvas><svg viewBox="0 0 200 200"><g class="ring"><circle cx="100" cy="100" r="92" fill="none" stroke="#F2A900" stroke-width="1.5" stroke-dasharray="3 9"/></g><circle cx="100" cy="100" r="74" fill="#0D2048" stroke="#25396a" stroke-width="2"/><path class="bolt" d="M112 40 70 108h32l-10 52 46-74h-32z" fill="#F2A900"/></svg></div>
+<div class="stage" aria-hidden="true"><span class="chip a">3D · ಎಳೆದು ತಿರುಗಿಸಿ</span><span class="chip b">⚡ ಕರ್ನಾಟಕ</span><svg class="fb" viewBox="0 0 100 100"><path d="M57 7 23 57h21l-7 37 41-52H55z" fill="#F2A900"/></svg><canvas id="scene3d" width="800" height="860"></canvas></div>
 </header>
 </div>
-<div class="ticker" aria-hidden="true"><div>
-<span>⚡</span>Karnataka <span>·</span> ತುಮಕೂರು <span>·</span> Temples <span>·</span> ಕೋಟೆ <span>·</span> History <span>·</span> ಊರಿನ ಕಥೆ <span>·</span> Facts <span>·</span> Tips <span>·</span> Karnataka <span>·</span> ತುಮಕೂರು <span>·</span> Temples <span>·</span> ಕೋಟೆ <span>·</span> History <span>·</span> ಊರಿನ ಕಥೆ <span>·</span> Facts <span>·</span> Tips <span>·</span>
-</div></div>
+<div class="ticker" aria-hidden="true"><div><span>⚡</span>Karnataka <span>·</span> ತುಮಕೂರು <span>·</span> Temples <span>·</span> ಕೋಟೆ <span>·</span> History <span>·</span> ಊರಿನ ಕಥೆ <span>·</span> Facts <span>·</span> Tips <span>·</span> Karnataka <span>·</span> ತುಮಕೂರು <span>·</span> Temples <span>·</span> ಕೋಟೆ <span>·</span> History <span>·</span> ಊರಿನ ಕಥೆ <span>·</span> Facts <span>·</span> Tips <span>·</span> </div></div>
 
-<style>
-section{padding:60px 0}
-.sec{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
-h2{font-family:var(--display);font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.25}
-.sec small{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.75rem}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.step{background:var(--ink);padding:24px}
-.step b{font-family:var(--display);color:var(--gold);font-size:1.5rem}
-.step h3{font-size:1.05rem;margin:6px 0 4px}
-.step p{color:var(--mute);font-size:.92rem}
-</style>
-<section><div class="wrap">
+<section id="process"><div class="wrap">
 <div class="sec"><h2>ಒಂದು Spark ಹೇಗೆ ತಯಾರಾಗುತ್ತೆ</h2><small>Process</small></div>
-<div class="steps">
-<div class="step"><b>01</b><h3>Research</h3><p>ಪ್ರತಿ number ಮತ್ತು ವರ್ಷವನ್ನ ಹಲವು sources ನಲ್ಲಿ check ಮಾಡ್ತೀವಿ. ಖಚಿತವಿಲ್ಲದ್ದನ್ನ "ಅಂತ ಹೇಳ್ತಾರೆ" ಅಂತ ಹೇಳ್ತೀವಿ.</p></div>
-<div class="step"><b>02</b><h3>Kannada Script</h3><p>ಸರಳ ಕನ್ನಡ, ಒಂದು ನಿಮಿಷದ ಕಥೆ. ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ.</p></div>
-<div class="step"><b>03</b><h3>3D Reel</h3><p>Low-poly animation, word-by-word captions. ದೃಶ್ಯಗಳು illustration ಅಂತ ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸ್ತೀವಿ.</p></div>
+<div class="bento">
+<div><b>01</b><h3>Research</h3><p>ಪ್ರತಿ number ಮತ್ತು ವರ್ಷವನ್ನ ಹಲವು sources ನಲ್ಲಿ check ಮಾಡ್ತೀವಿ. ಖಚಿತವಿಲ್ಲದ್ದನ್ನ "ಅಂತ ಹೇಳ್ತಾರೆ" ಅಂತ ಹೇಳ್ತೀವಿ.</p></div>
+<div><b>02</b><h3>Kannada Script</h3><p>ಸರಳ ಕನ್ನಡ, ಒಂದು ನಿಮಿಷದ ಕಥೆ. ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ.</p></div>
+<div><b>03</b><h3>3D Reel</h3><p>Low-poly animation, word-by-word captions. ದೃಶ್ಯಗಳು illustration ಅಂತ ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸ್ತೀವಿ.</p></div>
 </div>
 </div></section>
 
-<style>
-.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 22px;margin:0 -20px;scrollbar-color:var(--gold) var(--panel)}
-.poster{position:relative;flex:0 0 min(250px,68vw);aspect-ratio:9/16;border-radius:10px;overflow:hidden;scroll-snap-align:start;border:1px solid var(--line);background:var(--panel);transition:transform .35s,border-color .35s,box-shadow .35s}
-.poster:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 40px -12px rgba(242,169,0,.35)}
-.poster img{width:100%;height:100%;object-fit:cover;display:block}
-.cap{position:absolute;inset:auto 0 0 0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(5,12,30,.94) 55%);display:flex;flex-direction:column;gap:2px}
-.cap b{font-family:var(--display);font-size:1rem;line-height:1.3}
-.cap span{font-size:.72rem;color:var(--mute)}
-.cap i{font-style:normal;align-self:flex-start;margin-top:6px;font-size:.72rem;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 10px}
-.pn{position:absolute;top:-30px;left:14px;font-family:var(--display);font-size:1.5rem;color:var(--gold)!important;text-shadow:0 2px 10px #000}
-.hint{color:var(--mute);font-size:.8rem;margin-top:4px}
-</style>
-<section><div class="wrap">
+<section id="reels"><div class="wrap">
 <div class="sec"><h2>ಇದುವರೆಗಿನ Reels</h2><small>Cover gallery</small></div>
 <div class="rail" tabindex="0" aria-label="Reel covers, scroll sideways"><article class="poster"><img src="covers/01.jpg" alt="Cover of reel 01: Village story · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">01</span><b>ಪಟ್ಟನಾಯಕನಹಳ್ಳಿ</b><span>Village story · Sira taluk</span><i>ಶಿರಾ ತಾಲೂಕು</i></div></article><article class="poster"><img src="covers/02.jpg" alt="Cover of reel 02: Temple · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">02</span><b>ಸೀಬಿ ನರಸಿಂಹ ದೇವಸ್ಥಾನ</b><span>Temple · Sira taluk</span><i>ಸೀಬಿ</i></div></article><article class="poster"><img src="covers/03.jpg" alt="Cover of reel 03: Transport · Bengaluru" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">03</span><b>BMTC ಬಸ್‌ಗಳು</b><span>Transport · Bengaluru</span><i>ಬೆಂಗಳೂರು</i></div></article><article class="poster"><img src="covers/04.jpg" alt="Cover of reel 04: Temple · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">04</span><b>ಕ್ಯಾದಿಗುಂಟೆ ರಂಗನಾಥ ಸ್ವಾಮಿ</b><span>Temple · Sira taluk</span><i>ಕ್ಯಾದಿಗುಂಟೆ</i></div></article><article class="poster"><img src="covers/05.jpg" alt="Cover of reel 05: Fort · Tumakuru district" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">05</span><b>ಮಧುಗಿರಿ ಕೋಟೆ</b><span>Fort · Tumakuru district</span><i>43 km · 3,930 ft</i></div></article><article class="poster"><img src="covers/06.jpg" alt="Cover of reel 06: History · Sira taluk" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">06</span><b>ಶಿರಾ ಇತಿಹಾಸ + ರಂಗನಾಥಪುರ</b><span>History · Sira taluk</span><i>Sira Subah 1687</i></div></article><article class="poster"><img src="covers/07.jpg" alt="Cover of reel: Ayyappa" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">07</span><b>ಅಯ್ಯಪ್ಪ · ಶಬರಿಮಲೆ</b><span>Temple story</span><i>Sabarimala</i></div></article><article class="poster"><img src="covers/08.jpg" alt="Cover of reel: Baragur" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">08</span><b>ಬರಗೂರು</b><span>Village story · Sira taluk</span><i>ಶಿರಾ ತಾಲೂಕು</i></div></article><article class="poster"><img src="covers/09.jpg" alt="Cover of reel: Devarayanadurga" loading="lazy" width="540" height="960"><div class="cap"><span class="pn">09</span><b>ದೇವರಾಯನದುರ್ಗ</b><span>Twin Narasimha temples</span><i>ತುಮಕೂರು</i></div></article></div>
 <p class="hint">ಪಕ್ಕಕ್ಕೆ swipe ಮಾಡಿ → ಎಲ್ಲಾ reels Instagram @smartspark.in ನಲ್ಲಿ</p>
 </div></section>
 
-<style>
-#order .opts{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
-select{width:100%;padding:13px;border-radius:4px;border:1px solid var(--line);background:var(--ink);color:var(--text);font:inherit}
-.kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:8px 0 30px}
-.kind{border:1px solid var(--line);border-left:3px solid var(--gold);padding:16px;border-radius:4px;background:var(--panel)}
-.kind b{display:block;font-family:var(--display)}
-.kind span{color:var(--mute);font-size:.85rem}
-</style>
 <section id="order"><div class="wrap">
 <div class="sec"><h2>ನಿಮಗೂ ಒಂದು Reel ಬೇಕಾ?</h2><small>Get a Reel</small></div>
 <p class="lead2">ನಿಮ್ಮ ದೇವಸ್ಥಾನ, ಊರು, ಅಂಗಡಿ ಅಥವಾ ಕಾರ್ಯಕ್ರಮದ ಬಗ್ಗೆ ಇದೇ ಸ್ಟೈಲ್‌ನಲ್ಲಿ 3D Kannada reel ಮಾಡಿಕೊಡ್ತೀವಿ. ಯಾರಿಗೆ ಯಾವ ತರದ video ಬೇಕು ಅಂತ ಕೆಳಗೆ ಬರೆದು DM ಮಾಡಿ.</p>
@@ -159,17 +173,6 @@ select{width:100%;padding:13px;border-radius:4px;border:1px solid var(--line);ba
 </div>
 </div></section>
 
-<style>
-#suggest{background:var(--panel);border-block:1px solid var(--line)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-@media(max-width:700px){.grid2{grid-template-columns:1fr}}
-label{display:block;margin:14px 0 6px;font-size:.85rem;color:var(--mute);letter-spacing:.06em}
-input,textarea{width:100%;padding:13px;border-radius:4px;border:1px solid var(--line);background:var(--ink);color:var(--text);font:inherit}
-textarea{min-height:90px;resize:vertical}
-.msg{padding:18px;border:1px dashed var(--gold);border-radius:4px;white-space:pre-wrap;min-height:120px;background:var(--ink)}
-.note{font-size:.85rem;color:var(--mute);margin-top:10px;min-height:1.4em}
-.lead2{color:var(--mute);max-width:52ch;margin-bottom:8px}
-</style>
 <section id="suggest"><div class="wrap">
 <div class="sec"><h2>ಮುಂದಿನ Reel ನಿಮ್ಮ ಊರಿನದು</h2><small>Suggest</small></div>
 <p class="lead2">ಊರಿನ ಹೆಸರು ಬರೆಯಿರಿ. Message ತಯಾರಾಗುತ್ತೆ, Copy ಮಾಡಿ Instagram DM ನಲ್ಲಿ ಕಳಿಸಿ.</p>
@@ -188,13 +191,7 @@ textarea{min-height:90px;resize:vertical}
 </div>
 </div></section>
 
-<style>
-footer{padding:40px 0 56px;color:var(--mute);font-size:.85rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer b{color:var(--gold)}
-</style>
-<footer><div class="wrap"><span><b>SMART SPARK</b> · @smartspark.in</span><span>ದೃಶ್ಯಗಳು ವಿವರಣೆಗಾಗಿ ಮಾಡಿದ ILLUSTRATION ಮಾತ್ರ.</span></div></footer>
-
+<footer><div class="wrap"><img src="logo/logo-horizontal.png" alt="SMART SPARK · ಕನ್ನಡದಲ್ಲಿ ದಿನಕ್ಕೊಂದು ಸ್ಪಾರ್ಕ್"><span>@smartspark.in · ದೃಶ್ಯಗಳು ವಿವರಣೆಗಾಗಿ ಮಾಡಿದ ILLUSTRATION ಮಾತ್ರ.</span></div></footer>
 <script>
 const $=i=>document.getElementById(i);
 const EMPTY='ಊರಿನ ಹೆಸರು ಬರೆದ್ರೆ ಇಲ್ಲಿ message ಕಾಣಿಸುತ್ತೆ.';
@@ -231,10 +228,9 @@ $('copy2').addEventListener('click',async()=>{
   catch(e){$('st2').textContent='Copy ಆಗಲಿಲ್ಲ. ಮೇಲಿನ message ಒತ್ತಿ ಹಿಡಿದು copy ಮಾಡಿ.'}
 });
 </script>
-
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
-const mark=document.querySelector('.mark'),cv=document.getElementById('scene3d');
+const mark=document.querySelector('.stage'),cv=document.getElementById('scene3d');
 try{
 const THREE=await import('three');
 const r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -275,7 +271,7 @@ frame();mark.classList.add('live');
 }catch(e){console.warn('3D hero off',e)}
 // reveal on scroll + 3D tilt on posters
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.step,.kind,.sec,.lead').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+document.querySelectorAll('.bento>div,.kind,.sec,.lead,.stat').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
 if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.poster').forEach(p=>{
  p.addEventListener('pointermove',e=>{const b=p.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;p.style.transform=`translateY(-6px) rotateY(${x*14}deg) rotateX(${-y*14}deg)`});
  p.addEventListener('pointerleave',()=>p.style.transform='')});
