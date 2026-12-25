@@ -27,7 +27,7 @@ while(life.children.length>want*2)life.remove(life.children.at(-1));
 while(life.children.length<want*2){const a=life.children.length/2*2.4,x=Math.cos(a)*2.3,z=Math.sin(a)*2.1;add(life,box(.12,.5,.12),0x6b4226,x,.25,z);add(life,ball(.35),0x2f7d4f,x,.75,z)}}
 add(spark,ball(.25),0xffd256,0,0,0).material.emissive.set(0xf2a900);spark.visible=false;
 $('form').addEventListener('input',update);
-$('form').addEventListener('submit',()=>{update();if($('next').textContent.includes('copy'))fly=1});
+addEventListener('sent',()=>fly=1);
 new ResizeObserver(()=>{const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.zoom=Math.min(1,w/h/1.1);cam.updateProjectionMatrix()}).observe(canvas);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 update();

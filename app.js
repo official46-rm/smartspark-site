@@ -5,8 +5,16 @@ const li=document.createElement('li');li.innerHTML=`<a href="https://www.instagr
 for(const f of ['ಎಲ್ಲಾ','ದೇವಸ್ಥಾನ','ಊರು','ಕೋಟೆ','ಇತರೆ']){const b=document.createElement('button');b.className='btn'+(f==='ಎಲ್ಲಾ'?'':' ghost');b.textContent=f;b.onclick=()=>{for(const x of $('filters').children)x.classList.toggle('ghost',x!==b);show(f)};$('filters').append(b)}
 show('ಎಲ್ಲಾ');
 let step=0;const sets=document.querySelectorAll('fieldset');
-function message(){let s='ನಮಸ್ಕಾರ SMART SPARK! ನಮಗೆ '+$('type').value+' ಬಗ್ಗೆ ಒಂದು reel ಬೇಕು.';for(const [id,l] of [['name','ಹೆಸರು'],['place','ಸ್ಥಳ'],['details','ವಿವರ']]){const v=$(id).value.trim();if(v)s+=`\n${l}: ${v}`}$('preview').textContent=s;return s}
-function go(n){step=n;sets.forEach((s,i)=>s.hidden=i!==n);$('back').hidden=!n;$('next').textContent=n===2?'Message copy ಮಾಡಿ':'ಮುಂದೆ';$('status').textContent=''}
-$('form').oninput=message;$('back').onclick=()=>go(step-1);
-$('form').onsubmit=async e=>{e.preventDefault();if(step<2)return go(step+1);try{await navigator.clipboard.writeText(message());$('status').textContent='Copy ಆಯಿತು. Instagram DM ನಲ್ಲಿ paste ಮಾಡಿ.'}catch{$('status').textContent='Message select ಮಾಡಿ copy ಮಾಡಿ.'}};
-message();
+// web3forms.com ಇಂದ ಬಂದ access key ಇಲ್ಲಿ ಹಾಕಿ
+const KEY='';
+function go(n){step=n;sets.forEach((s,i)=>s.hidden=i!==n);$('back').hidden=!n;$('next').textContent=n===2?'ಕಳುಹಿಸಿ':'ಮುಂದೆ';$('status').textContent=''}
+$('back').onclick=()=>go(step-1);
+$('form').onsubmit=async e=>{e.preventDefault();if(step<2)return go(step+1);
+const say=t=>$('status').textContent=t,v=id=>$(id).value.trim();
+if(!v('contact')){go(1);say('ನಿಮ್ಮ Phone ಅಥವಾ Instagram ID ಹಾಕಿ.');return}
+if(!KEY){say('Message ಕಳುಹಿಸುವ ವ್ಯವಸ್ಥೆ ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ.');return}
+$('next').disabled=true;say('ಕಳುಹಿಸುತ್ತಿದೆ…');
+try{const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'ಹೊಸ reel request: '+(v('place')||v('type')),'ವಿಷಯ':v('type'),'ಊರು':v('place'),'ಹೆಸರು':v('name'),'ಸಂಪರ್ಕ':v('contact'),'ವಿವರ':v('details')})});
+const d=await res.json();if(!d.success)throw 0;say('ನಿಮ್ಮ message ತಲುಪಿದೆ. ಧನ್ಯವಾದ!');dispatchEvent(new Event('sent'))}
+catch{say('ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.')}
+$('next').disabled=false};
