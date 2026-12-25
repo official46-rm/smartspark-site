@@ -25,3 +25,12 @@ section h2{text-align:center}section h2::after{content:"";display:block;width:90
 .cta{margin:90px 5% 0;text-align:center;padding:30px 20px 60px;border-radius:32px;background:linear-gradient(120deg,#e4533b,#7a2b4a)}
 @media(max-width:750px){header{height:780px}#island{inset:310px 0 0;height:470px}header .copy{top:25px;left:5%;right:5%;text-align:center;margin:auto}h1{font-size:2.8rem}}
 @media(prefers-reduced-motion:reduce){.tape p{animation:none}#flow img{transition:none}}
+
+/* story road */
+#road{list-style:none;margin:0;padding:20px 0;position:relative}
+#road::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 28px);width:56px;border-radius:30px;background:repeating-linear-gradient(#ffd256 0 24px,transparent 24px 48px) center/5px 100% no-repeat,#1b2036}
+#road li{width:calc(50% - 60px);margin-bottom:28px;position:relative}#road li:nth-child(even){margin-left:auto}
+#road a{display:block;text-decoration:none;text-align:center;background:#fff7e6;color:#081230;border-radius:90px 90px 10px 10px;overflow:hidden;max-width:300px;margin:auto;box-shadow:10px 10px 0 #04091c;transform:perspective(700px) rotateY(12deg);transition:transform .25s}
+#road li:nth-child(even) a{transform:perspective(700px) rotateY(-12deg)}#road li a:hover,#road li a:focus-visible{transform:translateY(-6px)}
+#road small{display:block;background:#f2a900;padding:22px 10px 10px;font-weight:700;font-size:1rem}#road b{display:block;padding:18px 14px 4px;font-size:1.35rem;line-height:1.4}#road span{display:block;padding-bottom:16px;font-size:.85rem;color:#8a3b20}
+@media(max-width:750px){#road::before{left:0;width:30px}#road li,#road li:nth-child(even){width:auto;margin-left:50px}}
