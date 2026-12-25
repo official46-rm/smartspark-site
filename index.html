@@ -3,7 +3,8 @@
 <link rel="icon" href="logo/logo-icon.svg"><link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;700;800&family=Noto+Sans+Kannada:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
 <nav><a href="#home" class="brand"><img src="logo/logo-icon.svg" alt="">SMART SPARK</a><div><a href="#stories">ಕಥೆಗಳು</a><a href="#reel">Reel ಕೇಳಿ</a><a class="btn" href="https://www.instagram.com/smartspark.in/" target="_blank" rel="noopener">Instagram</a></div></nav>
 <header id="home"><div class="copy"><h1>ದಿನಕ್ಕೊಂದು<br>SMART SPARK</h1><p>ಕರ್ನಾಟಕದ ಊರು, ದೇವಸ್ಥಾನ, ಕೋಟೆ ಮತ್ತು ಮರೆತುಹೋದ ಕಥೆಗಳು. ಕನ್ನಡದಲ್ಲಿ, 3D ದೃಶ್ಯಗಳಲ್ಲಿ.</p><a class="btn" href="#stories">ಕಥೆಗಳನ್ನು ನೋಡಿ</a></div><div id="island"><canvas aria-label="ಬೆಟ್ಟ, ಕೋಟೆ ಮತ್ತು ದೇವಸ್ಥಾನದ 3D ದೃಶ್ಯ"></canvas><small>ತಿರುಗಿಸಲು ಎಳೆಯಿರಿ</small></div></header>
-<main>
+<div class="tape" aria-hidden="true"><p>ದೇವಸ್ಥಾನ ✦ ಕೋಟೆ ✦ ಊರು ✦ ಇತಿಹಾಸ ✦ ಜಾತ್ರೆ ✦ ದೇವಸ್ಥಾನ ✦ ಕೋಟೆ ✦ ಊರು ✦ ಇತಿಹಾಸ ✦ ಜಾತ್ರೆ</p></div>
+<main><section id="show"><h2>ಕಥೆಗಳ 3D ಲೋಕ</h2><div id="flow"></div><div class="arrows"><button class="btn" id="prev" aria-label="ಹಿಂದಿನ ಕಥೆ">‹</button><b id="now" aria-live="polite"></b><button class="btn" id="fwd" aria-label="ಮುಂದಿನ ಕಥೆ">›</button></div></section>
 <section id="stories"><h2>ಕರ್ನಾಟಕದ ಕಥೆಗಳು</h2><div id="filters"></div><div id="grid"></div></section>
 <section><h2>ಒಂದು ಕಥೆ ಹೇಗೆ ತಯಾರಾಗುತ್ತದೆ</h2><ol class="steps"><li><b>Research</b>ಸ್ಥಳೀಯ ಇತಿಹಾಸ ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳ ಪರಿಶೀಲನೆ.</li><li><b>ಕನ್ನಡ ಧ್ವನಿ</b>ಸರಳ, ಚಿಕ್ಕ narration ಮತ್ತು captions.</li><li><b>3D ದೃಶ್ಯ</b>Motion, light ಮತ್ತು sound ಮೂಲಕ ಕಥೆಗೆ ಜೀವ.</li></ol></section>
 <section id="reel"><h2>ನಿಮ್ಮ ಊರಿನ ಕಥೆ ಹೇಳೋಣ</h2><div class="studio"><form id="form">
@@ -14,5 +15,6 @@
 <pre id="preview"></pre></div></section>
 </main>
 <dialog id="box"><img alt=""><h3></h3><a class="btn" href="https://www.instagram.com/smartspark.in/" target="_blank" rel="noopener">Instagram ನಲ್ಲಿ ನೋಡಿ</a> <button class="btn ghost" id="close">ಮುಚ್ಚಿ</button></dialog>
+<div class="cta"><h2>ಹೊಸ ಕಥೆಗಳಿಗಾಗಿ ಜೊತೆಯಾಗಿ</h2><a class="btn" href="https://www.instagram.com/smartspark.in/" target="_blank" rel="noopener">@smartspark.in Follow ಮಾಡಿ</a></div>
 <footer>SMART SPARK · ಕನ್ನಡದಲ್ಲಿ ಕಥೆಗಳು, ಹೊಸ ದೃಷ್ಟಿಯಲ್ಲಿ · @smartspark.in</footer>
 <script src="app.js"></script><script type="module" src="scene.js"></script></body></html>
