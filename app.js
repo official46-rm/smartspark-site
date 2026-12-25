@@ -6,7 +6,7 @@ for(const f of ['ಎಲ್ಲಾ','ದೇವಸ್ಥಾನ','ಊರು','ಕೋ
 show('ಎಲ್ಲಾ');
 let step=0;const sets=document.querySelectorAll('fieldset');
 // web3forms.com ಇಂದ ಬಂದ access key ಇಲ್ಲಿ ಹಾಕಿ
-const KEY='';
+const KEY='6635e980-6683-4a77-b1d2-7f17119085b4';
 function go(n){step=n;sets.forEach((s,i)=>s.hidden=i!==n);$('back').hidden=!n;$('next').textContent=n===2?'ಕಳುಹಿಸಿ':'ಮುಂದೆ';$('status').textContent=''}
 $('back').onclick=()=>go(step-1);
 $('form').onsubmit=async e=>{e.preventDefault();if(step<2)return go(step+1);
